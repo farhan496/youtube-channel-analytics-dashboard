@@ -4,7 +4,7 @@ Data analysis and an interactive dashboard on **995 top YouTube channels worldwi
 
 **Live dashboard:** [View on Looker https://datastudio.google.com/reporting/55616b1f-d6ef-495d-8849-5e49179fb22d
 
-![Dashboard preview](screenshot.png)
+![Dashboard preview](Screenshot.png)
 
 ## Project Overview
 
