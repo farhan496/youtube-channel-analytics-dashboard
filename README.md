@@ -23,8 +23,8 @@ This project covers the full analytics workflow: collecting the data, cleaning i
 3. **Dashboard:** Built an interactive Looker Studio dashboard with:
    - Category and year filters
    - KPI cards for total subscribers and total views
-   - Top 20 channels by subscribers
-   - Top 20 channels by total views
+   - Top 10 channels by subscribers
+   - Top 10 channels by total views
    - A channel performance leaderboard (rank, channel, category, subscribers, views, videos, subscribers per year)
 
 ## Key Insights
